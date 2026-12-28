@@ -1,0 +1,8 @@
+# Local working papers, never published
+*.private.md
+HANDOFF.md
+
+.DS_Store
+*.log
+.env
+.env.*
