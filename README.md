@@ -17,7 +17,7 @@ ARGYNE compares software releases and shows the evidence behind every observatio
 
 ## What works today, locally
 
-- Fixed rules for all six services, applied to files and labels supplied by hand. They are not AI and not a professional audit.
+- Fixed rules for all six services, applied to files and labels supplied by hand. They are not AI.
 - A report format with a SHA-256 digest, and a command that checks a report file against its digest.
 - A replay that links each step to the findings and evidence in the report.
 - A simulated registry that records a commitment to a report and rejects an altered copy. Nothing has been recorded on a real network.
