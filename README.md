@@ -19,7 +19,7 @@ The open services include one free check a day. Sign in with a GitHub account or
 
 ## What the checks are
 
-- Every check is a fixed rule, not AI inference. No submitted code is run.
+- Fixed rules find the issues, and AI explains them in plain words. No submitted code is run.
 - Every finding points to its evidence.
 - A check with missing input says "not assessed". That is never a pass.
 - A matching digest shows that a file has not changed. It does not show that the software is safe or that the report is right.
@@ -30,7 +30,8 @@ The open services include one free check a day. Sign in with a GitHub account or
 | --- | --- |
 | [core](https://github.com/argynedev/core) | The formats for missions, reports and replays, report exports, and a command that checks a report against its digest |
 | [replay](https://github.com/argynedev/replay) | The viewer that links each step of a mission to its findings and evidence |
-| [contracts](https://github.com/argynedev/contracts) | A registry that records a commitment to a report. It runs locally and simulated. It has not been deployed or audited |
+
+Both are under the MIT licence.
 
 ## Contact
 
